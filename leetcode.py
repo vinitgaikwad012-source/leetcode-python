@@ -29,9 +29,17 @@
 
 
 # que no-4
-orderlist = [105, 42, 17, 88, 31, 60, 204, 73]
-new_list = []
-for i in orderlist:
-    if i % 2 == 0:
-        new_list.append(i)
-print("Even numbers:", new_list)
+# orderlist = [105, 42, 17, 88, 31, 60, 204, 73]
+# new_list = []
+# for i in orderlist:
+#     if i % 2 == 0:
+#         new_list.append(i)
+# print("Even numbers:", new_list)
+
+# que no-5
+orderlist = [10, 20, 30, 40, 50]
+reverse_list = []
+for i in range(len(orderlist)-1, -1, -1):
+    reverse_list.append(orderlist[i])
+print("Reversed list:", reverse_list)
+
