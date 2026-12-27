@@ -37,9 +37,14 @@
 # print("Even numbers:", new_list)
 
 # que no-5
-orderlist = [10, 20, 30, 40, 50]
-reverse_list = []
-for i in range(len(orderlist)-1, -1, -1):
-    reverse_list.append(orderlist[i])
-print("Reversed list:", reverse_list)
+# orderlist = [10, 20, 30, 40, 50]
+# reverse_list = []
+# for i in range(len(orderlist)-1, -1, -1):
+#     reverse_list.append(orderlist[i])
+# print("Reversed list:", reverse_list)
 
+# que no-6
+orderlist = [10, 20, 30, 40, 50]
+for i in orderlist:
+    if i == 30:
+        print("found")
