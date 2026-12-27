@@ -8,7 +8,11 @@
 
 
 orderlist = [100, 20, 150, 200, 250, 300, 80]
+biggest = orderlist[0]      
+
 for i in orderlist:
-    if i == max(orderlist):
-        print(i)
+    if i > biggest:         
+        biggest = i         
+
+print(biggest)
     
