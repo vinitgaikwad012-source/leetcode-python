@@ -17,10 +17,21 @@
 # print(biggest)
 
 # que no-3
+# orderlist = [105, 42, 17, 88, 31, 60, 204, 73]
+# count = 0
+# for i in orderlist:
+#     if i % 2 == 0:
+#         count += 1
+#         print(i)
+# print("Count of even numbers:", count)
+
+# its been while since i have done this, but this i write the code without ai and main main part is last time i did on que 5 or 6 and now its on que3 well i did programming 
+
+
+# que no-4
 orderlist = [105, 42, 17, 88, 31, 60, 204, 73]
-count = 0
+new_list = []
 for i in orderlist:
     if i % 2 == 0:
-        count += 1
-        print(i)
-print("Count of even numbers:", count)
+        new_list.append(i)
+print("Even numbers:", new_list)
