@@ -78,12 +78,36 @@
 # Store the counts in a dictionary and print it.
 # Expected output: {'b': 1, 'a': 3, 'n': 2}
 
-word = "banana"
-new_word = {}
-for i in word:
-    if i in new_word:
-        new_word[i] +=1 
-    else:
-        new_word[i] =1
+# word = "banana"
+# new_word = {}
+# for i in word:
+#     if i in new_word:
+#         new_word[i] +=1 
+#     else:
+#         new_word[i] =1
+    
+# print(new_word)
 
-print(new_word)
+
+# Question 10: Find the Most Frequent Letter (Dictionary + Max)
+# Given a word, find which letter appears the most times and print it.
+# Expected output: a
+
+# word = "banana"
+# new_word = {}
+
+# for i in word:
+#     if i in new_word:
+#         new_word[i] += 1
+#     else:
+#         new_word[i] = 1
+
+# number = max(new_word, key=new_word.get)
+# print(number) 
+
+# well this was a bit imp que i need to practice this que often
+# iam wrinting this because i dont forgrt that i need to practice on this type que
+
+
+
+
