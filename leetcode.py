@@ -44,7 +44,15 @@
 # print("Reversed list:", reverse_list)
 
 # que no-6
-orderlist = [10, 20, 30, 40, 50]
+# orderlist = [10, 20, 30, 40, 50]
+# for i in orderlist:
+#     if i == 30:
+#         print("found")
+
+# que no-7
+orderlist = [10, 20, 10, 30, 20, 40, 30, 50]
+new_orderlist = []
 for i in orderlist:
-    if i == 30:
-        print("found")
+    if i not in new_orderlist:
+        new_orderlist.append(i)
+print(new_orderlist)
