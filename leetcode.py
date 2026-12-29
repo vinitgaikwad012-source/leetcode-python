@@ -50,9 +50,25 @@
 #         print("found")
 
 # que no-7
-orderlist = [10, 20, 10, 30, 20, 40, 30, 50]
-new_orderlist = []
+# orderlist = [10, 20, 10, 30, 20, 40, 30, 50]
+# new_orderlist = []
+# for i in orderlist:
+#     if i not in new_orderlist:
+#         new_orderlist.append(i)
+# print(new_orderlist)
+
+# # Question 8: Count Frequency of Each Order (Dictionary)
+# Given a list of orders, count how many times each order appears.
+# Store the counts in a dictionary and print it.
+# Expected output: {10: 2, 20: 3, 30: 1, 40: 2}
+
+orderlist = [10, 20, 10, 30, 20, 40, 20, 40]
+new_orderlist = {}
+
 for i in orderlist:
-    if i not in new_orderlist:
-        new_orderlist.append(i)
-print(new_orderlist)
+    if i in new_orderlist:
+        new_orderlist[i] += 1
+    else:
+        new_orderlist[i] = 1
+
+print(new_orderlist)  
