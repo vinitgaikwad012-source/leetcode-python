@@ -62,13 +62,28 @@
 # Store the counts in a dictionary and print it.
 # Expected output: {10: 2, 20: 3, 30: 1, 40: 2}
 
-orderlist = [10, 20, 10, 30, 20, 40, 20, 40]
-new_orderlist = {}
+# orderlist = [10, 20, 10, 30, 20, 40, 20, 40]
+# new_orderlist = {}
 
-for i in orderlist:
-    if i in new_orderlist:
-        new_orderlist[i] += 1
+# for i in orderlist:
+#     if i in new_orderlist:
+#         new_orderlist[i] += 1
+#     else:
+#         new_orderlist[i] = 1
+
+# print(new_orderlist)  
+
+# Question 9: Count Each Letter in a Word (Dictionary)
+# Given a word, count how many times each letter appears.
+# Store the counts in a dictionary and print it.
+# Expected output: {'b': 1, 'a': 3, 'n': 2}
+
+word = "banana"
+new_word = {}
+for i in word:
+    if i in new_word:
+        new_word[i] +=1 
     else:
-        new_orderlist[i] = 1
+        new_word[i] =1
 
-print(new_orderlist)  
+print(new_word)
