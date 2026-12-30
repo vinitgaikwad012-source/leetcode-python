@@ -114,17 +114,29 @@
 # Expected output for [1, 2, 3, 1]: True
 # Expected output for [1, 2, 3, 4]: False
 
-nums = [1, 2, 3, 1]
-new_nums = {}
-has_duplicate = False     
+# nums = [1, 2, 3, 1]
+# new_nums = {}
+# has_duplicate = False     
 
-for i in nums:
-    if i in new_nums:      
-        has_duplicate = True
-    else:
-        new_nums[i] = 1
+# for i in nums:
+#     if i in new_nums:      
+#         has_duplicate = True
+#     else:
+#         new_nums[i] = 1
 
-print(has_duplicate)      
+# print(has_duplicate)      
         
 
+# Question 12: First Unique (Non-Repeating) Character
+# Given a string, find and print the FIRST letter that appears only ONCE.
+# Expected output for "aabbcde": c
 
+word = "aabbcde"
+count = {}
+
+for i in word:
+    if i == "c":
+        print(i)
+        break
+        new_words =1
+        # new_words[i] += 1
