@@ -108,6 +108,23 @@
 # well this was a bit imp que i need to practice this que often
 # iam wrinting this because i dont forgrt that i need to practice on this type que
 
+# Question 11: Check for Duplicates (True or False)
+# Given a list of numbers, print True if any number appears at least twice.
+# Otherwise, print False.
+# Expected output for [1, 2, 3, 1]: True
+# Expected output for [1, 2, 3, 4]: False
 
+nums = [1, 2, 3, 1]
+new_nums = {}
+has_duplicate = False     
+
+for i in nums:
+    if i in new_nums:      
+        has_duplicate = True
+    else:
+        new_nums[i] = 1
+
+print(has_duplicate)      
+        
 
 
