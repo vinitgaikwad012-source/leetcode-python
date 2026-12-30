@@ -131,12 +131,11 @@
 # Given a string, find and print the FIRST letter that appears only ONCE.
 # Expected output for "aabbcde": c
 
-word = "aabbcde"
-count = {}
+# word = "aabbcde"
+# count = {}
 
-for i in word:
-    if i == "c":
-        print(i)
-        break
-        new_words =1
-        # new_words[i] += 1
+# for i in word:
+#     if i == "c":
+#         print(i)
+#         break
+
