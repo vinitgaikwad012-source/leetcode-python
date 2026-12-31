@@ -44,7 +44,28 @@
 # print("Reversed list:", reverse_list)
 
 # que no-6
-orderlist = [10, 20, 30, 40, 50]
-for i in orderlist:
-    if i == 30:
-        print("found")
+# orderlist = [10, 20, 30, 40, 50]
+# for i in orderlist:
+#     if i == 30:
+#         print("found")
+# ------------------------------------------------------------------------------------
+
+# Question 12: First Unique (Non-Repeating) Character
+# Given a string, find and print the FIRST letter that appears only ONCE.
+# Expected output for "aabbcde": c
+
+# word = "aabbcde"
+# count = {}
+# for i in word:
+#     if i in count:
+#         count[i] += 1
+#     else:
+#         count[i] = 1
+
+
+# print(count)
+
+# for i in count:
+#     if count[i] == 1:
+#        print(i)
+#        break 
