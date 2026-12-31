@@ -48,7 +48,88 @@
 # for i in orderlist:
 #     if i == 30:
 #         print("found")
+<<<<<<< HEAD
 # ------------------------------------------------------------------------------------
+=======
+
+# que no-7
+# orderlist = [10, 20, 10, 30, 20, 40, 30, 50]
+# new_orderlist = []
+# for i in orderlist:
+#     if i not in new_orderlist:
+#         new_orderlist.append(i)
+# print(new_orderlist)
+
+# # Question 8: Count Frequency of Each Order (Dictionary)
+# Given a list of orders, count how many times each order appears.
+# Store the counts in a dictionary and print it.
+# Expected output: {10: 2, 20: 3, 30: 1, 40: 2}
+
+# orderlist = [10, 20, 10, 30, 20, 40, 20, 40]
+# new_orderlist = {}
+
+# for i in orderlist:
+#     if i in new_orderlist:
+#         new_orderlist[i] += 1
+#     else:
+#         new_orderlist[i] = 1
+
+# print(new_orderlist)  
+
+# Question 9: Count Each Letter in a Word (Dictionary)
+# Given a word, count how many times each letter appears.
+# Store the counts in a dictionary and print it.
+# Expected output: {'b': 1, 'a': 3, 'n': 2}
+
+# word = "banana"
+# new_word = {}
+# for i in word:
+#     if i in new_word:
+#         new_word[i] +=1 
+#     else:
+#         new_word[i] =1
+    
+# print(new_word)
+
+
+# Question 10: Find the Most Frequent Letter (Dictionary + Max)
+# Given a word, find which letter appears the most times and print it.
+# Expected output: a
+
+# word = "banana"
+# new_word = {}
+
+# for i in word:
+#     if i in new_word:
+#         new_word[i] += 1
+#     else:
+#         new_word[i] = 1
+
+# number = max(new_word, key=new_word.get)
+# print(number) 
+
+# well this was a bit imp que i need to practice this que often
+# iam wrinting this because i dont forgrt that i need to practice on this type que
+
+# Question 11: Check for Duplicates (True or False)
+# Given a list of numbers, print True if any number appears at least twice.
+# Otherwise, print False.
+# Expected output for [1, 2, 3, 1]: True
+# Expected output for [1, 2, 3, 4]: False
+
+# nums = [1, 2, 3, 1]
+# new_nums = {}
+# has_duplicate = False     
+
+# for i in nums:
+#     if i in new_nums:      
+#         has_duplicate = True
+#     else:
+#         new_nums[i] = 1
+
+# print(has_duplicate)      
+        
+>>>>>>> 34aceb33361c37b3cb469ce4b6bda865b570a67c
 
 # Question 12: First Unique (Non-Repeating) Character
 # Given a string, find and print the FIRST letter that appears only ONCE.
@@ -56,6 +137,7 @@
 
 # word = "aabbcde"
 # count = {}
+<<<<<<< HEAD
 # for i in word:
 #     if i in count:
 #         count[i] += 1
@@ -69,3 +151,11 @@
 #     if count[i] == 1:
 #        print(i)
 #        break 
+=======
+
+# for i in word:
+#     if i == "c":
+#         print(i)
+#         break
+
+>>>>>>> 34aceb33361c37b3cb469ce4b6bda865b570a67c
