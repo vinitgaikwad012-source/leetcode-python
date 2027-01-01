@@ -165,6 +165,5 @@ nums = [2, 7, 11, 15]
 target = 9
 
 for i in range(len(nums)):
-        if nums[i] == target:
-            break
-        print(i, nums.index(i + nums[i]))
+    needed = target - nums[i]
+    print(nums[i], needed)
